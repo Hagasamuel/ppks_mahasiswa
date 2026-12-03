@@ -15,13 +15,14 @@ require_once 'includes/helpers.php';
   <header class="navbar">
     <div class="navbar-container">
       <div class="logo">
-        <span class="logo-icon">🛡️</span> Portal Layanan PPKS
+        <img src="<?= BASE_URL ?>assets/gambar ppks.jpeg" alt="Logo PPKS" class="logo-icon"> Portal Layanan PPKS
       </div>
       <ul class="nav-links">
         <li><a href="<?= BASE_URL ?>index.php" class="active">Beranda</a></li>
         <li><a href="<?= BASE_URL ?>edukasi.php">Edukasi</a></li>
-        <li><a href="<?= BASE_URL ?>user/cek_status.php">Lacak Laporan</a></li>
-        <li><a href="<?= BASE_URL ?>edukasi.php#kontak">Kontak Darurat</a></li>
+        <li><a href="<?= BASE_URL ?>kontak.php">Kontak Darurat</a></li>
+        <li><a href="<?= BASE_URL ?>user/cek_status.php">Buat Laporan</a></li>
+        
 
         <?php if (isLoggedIn()): ?>
           <?php if ($_SESSION['user_role'] === 'admin'): ?>
@@ -32,7 +33,7 @@ require_once 'includes/helpers.php';
           <li><a href="<?= BASE_URL ?>auth/logout.php">Logout</a></li>
         <?php else: ?>
           <li><a href="<?= BASE_URL ?>auth/login.php">Login</a></li>
-          <li><a href="<?= BASE_URL ?>auth/daftar.php">Daftar</a></li>
+         
         <?php endif; ?>
       </ul>
     </div>
@@ -51,12 +52,12 @@ require_once 'includes/helpers.php';
       <a href="<?= BASE_URL ?>edukasi.php" class="btn-cta btn-secondary">Pelajari Prosedur</a>
     </div>
 
-    <p class="hero-note">🔒 Identitas Anda dijamin kerahasiaannya. Tersedia opsi pelaporan anonim.</p>
+    
   </section>
 
   <section class="features-container">
     <div class="feature-card card-1">
-      <div class="icon-box">🛡️</div>
+      <img src="<?= BASE_URL ?>assets/gambar ppks.jpeg" alt="Logo PPKS" class="logo-icon">
       <h3>Pengaduan Rahasia</h3>
       <p>Lapor secara anonim atau dengan identitas yang dirahasiakan. Hanya Satgas berwenang yang dapat mengakses.</p>
     </div>

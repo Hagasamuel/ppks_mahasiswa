@@ -130,7 +130,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <header class="navbar">
   <div class="navbar-container">
     <div class="logo">
-      <span class="logo-icon">🛡️</span> Portal Layanan PPKS
+       <img src="<?= BASE_URL ?>assets/gambar ppks.jpeg" alt="Logo PPKS" class="logo-icon"> Portal Layanan PPKS
     </div>
     <ul class="nav-links">
       <li><a href="<?= BASE_URL ?>index.php">Beranda</a></li>

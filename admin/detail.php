@@ -151,7 +151,7 @@ $riwayat->execute([$id]); $riwayat = $riwayat->fetchAll();
 <header class="navbar">
   <div class="navbar-container">
     <div class="logo">
-      <span class="logo-icon">🛡️</span> Portal Layanan PPKS
+       <img src="<?= BASE_URL ?>assets/gambar ppks.jpeg" alt="Logo PPKS" class="logo-icon"> Portal Layanan PPKS
     </div>
     <ul class="nav-links">
       <li><a href="<?= BASE_URL ?>index.php">Beranda</a></li>
@@ -221,8 +221,6 @@ $riwayat->execute([$id]); $riwayat = $riwayat->fetchAll();
         <?php endif; ?>
       </div>
     </div>
-
-    <!-- KANAN: Update Status + Riwayat -->
     <div>
       <div class="card form-card">
         <h3>Update Penanganan</h3>
@@ -258,7 +256,7 @@ $riwayat->execute([$id]); $riwayat = $riwayat->fetchAll();
           <?php foreach ($riwayat as $r): ?>
             <li>
               <?= statusBadge($r['status_baru']) ?>
-              <small><?= tglIndo($r['created_at']) ?> — oleh <?= sanitize($r['nama'] ?? 'Sistem') ?></small>
+              <small><?= tglIndo($r['created_at']) ?> — oleh <?= sanitize($r['nama'] ?? 'Admin') ?></small>
               <?php if ($r['catatan']): ?>
                 <p><?= sanitize($r['catatan']) ?></p>
               <?php endif; ?>
